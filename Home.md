@@ -5,6 +5,7 @@ Welcome to the CosmosIE wiki!
 # Current Pages
 
 - [Home](https://github.com/ToxicedIsOnTheLand/CosmosIE/wiki)
+  - [Current Pages](https://github.com/ToxicedIsOnTheLand/CosmosIE/wiki#current-pages)
 - [Setup and Installation](https://github.com/ToxicedIsOnTheLand/CosmosIE/wiki/Setup-and-Installation)
   - [Beta/NBeta Testing | Converting](https://github.com/ToxicedIsOnTheLand/CosmosIE/wiki/Setup-and-Installation#betanbeta-testing--converting)
     - [Guide](https://github.com/ToxicedIsOnTheLand/CosmosIE/wiki/Setup-and-Installation#guide)
