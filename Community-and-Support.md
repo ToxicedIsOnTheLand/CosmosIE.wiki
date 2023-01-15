@@ -13,7 +13,7 @@
 ## Community - Cosmos Artificial
 - [Cosmos AI](https://cosmosai.net/cube/discord)
 
-## Community - Cosmos Artificial
+## Community - Cosmos Effects
 - [Cosmos Effects](https://cosmosai.net/ie/discord)
 
 # Issue and Request
