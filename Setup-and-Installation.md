@@ -6,7 +6,7 @@
     - Beta Testing at [Beta Branch](https://github.com/ToxicedIsOnTheLand/CosmosIE/tree/beta)
     - NBeta Testing at [NEW Branch](https://github.com/ToxicedIsOnTheLand/CosmosIE/tree/new)
   - Official Beta/NBeta Testers are given the SXIE/JSON File(s) before Public Beta/NBeta
-## How to:
+## Guide
 - Download the JSON File you want
 - Rename the JSON to Config.json
   - For example: Grad3DCosmosAI.json > Config.json
