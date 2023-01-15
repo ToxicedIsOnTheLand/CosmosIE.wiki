@@ -1,4 +1,4 @@
-# Convert ZIP to SXIE
+# Beta/NBeta Testing | Converting
 **It's quite easy just download it then rename it*
 
 - This page is for people that wants to Beta/NBeta Test for CosmosIE
