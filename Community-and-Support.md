@@ -7,6 +7,8 @@
 ## Support - Cosmos Effects
 - [Discord Server](https://cosmosai.net/ie/discord)
 - [Contact](https://cosmosai.net/cube/contact)
+- [Discussions](https://github.com/ToxicedIsOnTheLand/CosmosIE/discussions/)
+- [Issues](https://github.com/ToxicedIsOnTheLand/CosmosIE/issues)
 
 # Communities
 
@@ -15,6 +17,7 @@
 
 ## Community - Cosmos Effects
 - [Cosmos Effects](https://cosmosai.net/ie/discord)
+- [Discussions](https://github.com/ToxicedIsOnTheLand/CosmosIE/discussions/)
 
 # Issue and Request
 
