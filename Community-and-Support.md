@@ -1,7 +1,7 @@
 # Supports
 
 ## Support - Cosmos Artificial
-- [Discord Server](https://cosmosai.net.cube/discord)
+- [Discord Server](https://cosmosai.net/cube/discord)
 - [Contact](https://cosmosai.net/cube/contact)
 
 ## Support - Cosmos Effects
