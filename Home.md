@@ -27,6 +27,7 @@ CosmosAI is a neural network that was first started at the beginning of 2021. Yo
     - [What is CosmosIE?](https://github.com/ToxicedIsOnTheLand/CosmosIE/wiki/Home/#what-is-cosmosie)
     - [Can I use the CosmosAI Logos?](https://github.com/ToxicedIsOnTheLand/CosmosIE/wiki/Home/#can-i-use-the-cosmosai-logos)
     - [When did CosmosIE start?](https://github.com/ToxicedIsOnTheLand/CosmosIE/wiki/Home/#when-did-cosmosie-start)
+    - [When did CosmosAI start?](https://github.com/ToxicedIsOnTheLand/CosmosIE/wiki#when-did-cosmosai-start)
   - [Current Pages](https://github.com/ToxicedIsOnTheLand/CosmosIE/wiki#current-pages)
 - [Setup and Installation](https://github.com/ToxicedIsOnTheLand/CosmosIE/wiki/Setup-and-Installation)
   - [Beta/NBeta Testing | Converting](https://github.com/ToxicedIsOnTheLand/CosmosIE/wiki/Setup-and-Installation#betanbeta-testing--converting)
