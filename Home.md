@@ -14,6 +14,10 @@ The Cosmos Logo is licensed under Creative Commons Attribution Share Alike 4.0 I
 
 CosmosIE started in December 29th of 2022 or near New Years eve.
 
+## When did CosmosAI start?
+
+CosmosAI is a neural network that was first started at the beginning of 2021. You can read more <a href="https://cosmosai.net/cube/help/general/#define">here</a>.
+
 **Work in Progress...**
 
 # Current Pages
