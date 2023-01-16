@@ -6,7 +6,7 @@ This wiki will give you information about CosmosIE or anything related to it.
 
 CosmosIE are Image Effects for the Program called ShareX, This was created by [ToxicedLOL](https://cosmosai.net/) and is Owned by [CosmosAI Services](https://cosmosai.net/).
 
-## Can I use the CosmosAI Logos?
+## Can I use the CosmosAI Logo(s)?
 
 The Cosmos Logo is licensed under Creative Commons Attribution Share Alike 4.0 International meaning you are allowed to use the logo located at <a href= "https://cosmosai.net/cube/logo.png">cosmosai.net/cube/logo.png</a> for creating Cosmos Artwork, Fan Art, Cosmos Banners, or any Cosmos Related Content. You may not redistribute the logo as your own however and you may not use it for any commercial purpose or any use not authorized by the Cosmos Technology and Services Media Department. If you would like to use it please contact the Cosmos Support team at <a href="https://cosmosai.net/cube/contact">cosmosai.net/cube/contact</a>. You can view the full terms of the license <a href="https://choosealicense.com/licenses/cc-by-sa-4.0/">here</a>.
 
