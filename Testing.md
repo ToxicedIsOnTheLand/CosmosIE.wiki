@@ -1,16 +1,16 @@
 # Requirements and Application
 
-*Current unavailable. *
+*Currently unavailable.*
 
 ## Requirement
 
-*Current unavailable. *
+*Currently unavailable.*
 
 ## Application
 
 ### Public Testing
 
-*Current unavailable. *
+*Currently unavailable.*
 
 #### Discord
 
@@ -18,11 +18,11 @@ To be apart of Public Testing go to our [Discord!](https://cosmosai.net/ie/disco
 
 #### Form
 
-*Current unavailable. *
+*Currently unavailable.*
 
 ### Private Testing
 
-*Current unavailable. *
+*Currently unavailable.*
 
 #### Discord
 
@@ -30,4 +30,4 @@ To apply to be apart of Private Testing go to our [Discord!](https://cosmosai.ne
 
 #### Form
 
-*Current unavailable. *
+*Currently unavailable.*
