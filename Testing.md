@@ -22,9 +22,7 @@ To be apart of Public Testing go to our [Discord!](https://cosmosai.net/ie/disco
 
 #### Forms
 
-Apply for Public Testing over [here!](https://app.supersimpleservice.com/bfbc4c72bddec2f3c91d/form/PTApp)
-
-**Currently not Working** - Check out our official Forms [here!](https://cosmosai.net/ie/form/)
+Apply for Public Testing over [here!](https://app.supersimpleservice.com/bfbc4c72bddec2f3c91d/form/PTApp) or Check out our official Forms [here!](https://cosmosai.net/ie/form/)
 
 #### Alternative
 
@@ -40,6 +38,4 @@ To apply to be apart of Private Testing go to our [Discord!](https://cosmosai.ne
 
 #### Forms
 
-The Form so you can apply for Private Testing is over [here!](https://app.supersimpleservice.com/bfbc4c72bddec2f3c91d/form/PRTApp)
-
-**Currently not Working** - Check out our official Forms [here!](https://cosmosai.net/ie/form/)
+The Form so you can apply for Private Testing is over [here!](https://app.supersimpleservice.com/bfbc4c72bddec2f3c91d/form/PRTApp) or Check out our official Forms [here!](https://cosmosai.net/ie/form/)
