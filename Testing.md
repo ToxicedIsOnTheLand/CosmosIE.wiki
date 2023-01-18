@@ -20,9 +20,11 @@ Required: Github Account, Discord Account, and Repository you want to test on.
 
 To be apart of Public Testing go to our [Discord!](https://cosmosai.net/ie/discord)
 
-#### Form
+#### Forms
 
 Apply for Public Testing over [here!](https://app.supersimpleservice.com/bfbc4c72bddec2f3c91d/form/PTApp)
+
+**Currently not Working** - Check out our official Forms [here!](https://cosmosai.net/ie/form/)
 
 #### Alternative
 
@@ -36,6 +38,8 @@ Short way out to being a Public Tester is to get the role on our Discord. (you n
 
 To apply to be apart of Private Testing go to our [Discord!](https://cosmosai.net/ie/discord)
 
-#### Form
+#### Forms
 
 The Form so you can apply for Private Testing is over [here!](https://app.supersimpleservice.com/bfbc4c72bddec2f3c91d/form/PRTApp)
+
+**Currently not Working** - Check out our official Forms [here!](https://cosmosai.net/ie/form/)
