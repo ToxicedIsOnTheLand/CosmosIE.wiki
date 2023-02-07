@@ -2,19 +2,19 @@
 
 Requirements and Applications for Public and Private Testing!
 
-*Currently on Work in Progress.*
+*Description currently on Work in Progress.*
 
 ## Requirement
 
 Required: Github Account, Discord Account, and Repository you want to test on.
 
-*Currently on Work in Progress.*
+*Description currently on Work in Progress.*
 
 ## Application
 
 ### Public Testing
 
-*Currently unavailable.*
+*Description currently unavailable.*
 
 #### Discord
 
@@ -30,7 +30,7 @@ Short way out to being a Public Tester is to get the role on our Discord. (you n
 
 ### Private Testing
 
-*Currently unavailable.*
+*Description currently unavailable.*
 
 #### Discord
 
